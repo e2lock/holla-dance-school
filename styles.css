@@ -383,6 +383,10 @@ h3 {
   object-position: center center;
 }
 
+.teacher-photo[src*="vernyy"] {
+  object-position: center center;
+}
+
 .role {
   margin: 6px 0 8px;
 }
