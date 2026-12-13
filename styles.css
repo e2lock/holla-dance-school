@@ -87,7 +87,9 @@ button {
 
 .brand img {
   flex: 0 0 auto;
-  border-radius: 12px;
+  width: 56px;
+  height: auto;
+  display: block;
 }
 
 .brand span {
@@ -267,9 +269,57 @@ h3 {
   padding: 0;
 }
 
+.about-location {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 18px;
+  align-items: stretch;
+  margin-top: 28px;
+}
+
+.about-location .facts {
+  margin-top: 0;
+}
+
 .facts {
   display: grid;
   gap: 12px;
+  align-content: start;
+}
+
+.fact-note {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.map {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.map iframe {
+  display: block;
+  width: 100%;
+  height: 320px;
+  border: 0;
+}
+
+.map figcaption {
+  padding: 12px 16px 14px;
+}
+
+.map figcaption a {
+  color: var(--accent-deep);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.map figcaption a:hover {
+  text-decoration: underline;
 }
 
 .facts li,
@@ -317,20 +367,20 @@ h3 {
 }
 
 .dirs div,
-.teachers li {
+.teacher-body {
   padding: 18px;
 }
 
-.avatar {
-  display: grid;
-  place-items: center;
-  width: 72px;
-  height: 72px;
-  margin-bottom: 14px;
-  border-radius: 50%;
-  background: linear-gradient(145deg, #ffd7c0, #f4b183);
-  color: #5a2e1f;
-  font-weight: 800;
+.teacher-photo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  height: auto;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.teacher-photo[src*="grinchenko"] {
+  object-position: center center;
 }
 
 .role {
@@ -521,7 +571,8 @@ select {
   .cards,
   .schedule-grid,
   .signup-grid,
-  .prices {
+  .prices,
+  .about-location {
     grid-template-columns: 1fr;
   }
 

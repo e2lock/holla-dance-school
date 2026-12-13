@@ -15,8 +15,8 @@
   <body>
     <header class="site-header">
       <a class="brand" href="#hero">
-        <img src="images/logo.svg" width="44" height="44" alt="">
-        <span>Holla Dance School</span>
+        <img src="images/logo.svg" width="56" height="53" alt="Holla Dance School">
+        <span>Holla</span>
       </a>
       <nav class="nav" aria-label="Разделы сайта">
         <a href="#about">О школе</a>
@@ -48,15 +48,32 @@
       </section>
 
       <section class="section" id="about">
-        <div class="wrap narrow">
+        <div class="wrap">
           <p class="section-kicker">О школе</p>
           <h2>Информация о школе</h2>
           <p class="section-lead">Мы школа Holla Dance School. Приглашаем сахалинцев в подростковые и взрослые группы на танцы в направлениях: хай-хилс, хип-хоп и хастл. Вас ждут новые тёплые знакомства, профессиональная команда учителей с 10-летним стажем и море позитивных эмоций.</p>
-          <ul class="facts">
-            <li><strong>Адрес</strong><span>Ленина 246А, Южно-Сахалинск</span></li>
-            <li><strong>Возраст</strong><span>с 16 лет</span></li>
-            <li><strong>Режим</strong><span>Пн–Сб, 10:00–22:00</span></li>
-          </ul>
+          <div class="about-location">
+            <ul class="facts">
+              <li>
+                <strong>Адрес</strong>
+                <span>Ленина 246А, Южно-Сахалинск</span>
+                <span class="fact-note">напротив кафе «Маруся»</span>
+              </li>
+              <li><strong>Возраст</strong><span>с 16 лет</span></li>
+              <li><strong>Режим</strong><span>Пн–Сб, 10:00–22:00</span></li>
+            </ul>
+            <figure class="map">
+              <iframe
+                title="Карта: Holla Dance School, Ленина 246А"
+                src="https://yandex.ru/map-widget/v1/?ll=142.729589%2C46.953265&amp;z=17&amp;pt=142.729589,46.953265,pm2rdm&amp;l=map&amp;lang=ru_RU"
+                loading="lazy"
+                allowfullscreen
+              ></iframe>
+              <figcaption>
+                <a href="https://yandex.ru/maps/?text=%D0%AE%D0%B6%D0%BD%D0%BE-%D0%A1%D0%B0%D1%85%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C%20246%D0%90" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a>
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -108,7 +125,7 @@
             </ol>
           </div>
           <figure class="hall">
-            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&amp;fit=crop&amp;w=1400&amp;h=1000&amp;q=80" width="1400" height="1000" alt="Светлый танцевальный зал" loading="lazy">
+            <img src="images/hall.png" width="1400" height="1000" alt="Зал Holla Dance School на Ленина 246А" loading="lazy">
             <figcaption>Зал на Ленина 246А</figcaption>
           </figure>
         </div>
@@ -118,25 +135,31 @@
         <div class="wrap">
           <p class="section-kicker">Команда</p>
           <h2>Учителя школы</h2>
-          <p class="section-lead">По одному педагогу на каждое направление. Фото поставим после фотосета.</p>
+          <p class="section-lead">По одному педагогу на каждое направление.</p>
           <ul class="cards teachers">
             <li>
-              <div class="avatar" aria-hidden="true">ЕК</div>
-              <h3>Гринченко Екатерина Петровна</h3>
-              <p class="role">Хай-хилс</p>
-              <p>Тренер с 10-летним опытом, чемпион России в направлении хай-хилс по Сахалинской области.</p>
+              <img class="teacher-photo" src="images/teachers/grinchenko.png" width="640" height="800" alt="Гринченко Екатерина Петровна" loading="lazy">
+              <div class="teacher-body">
+                <h3>Гринченко Екатерина Петровна</h3>
+                <p class="role">Хай-хилс</p>
+                <p>Тренер с 10-летним опытом, чемпион России в направлении хай-хилс по Сахалинской области.</p>
+              </div>
             </li>
             <li>
-              <div class="avatar" aria-hidden="true">ПС</div>
-              <h3>Седов Пётр Геннадьевич</h3>
-              <p class="role">Хип-хоп</p>
-              <p>Тренер из Москвы, призёр московских соревнований «MoscowHip» и «Hoppyrain».</p>
+              <img class="teacher-photo" src="images/teachers/sedov.png" width="640" height="800" alt="Седов Пётр Геннадьевич" loading="lazy">
+              <div class="teacher-body">
+                <h3>Седов Пётр Геннадьевич</h3>
+                <p class="role">Хип-хоп</p>
+                <p>Тренер из Москвы, призёр московских соревнований «MoscowHip» и «Hoppyrain».</p>
+              </div>
             </li>
             <li>
-              <div class="avatar" aria-hidden="true">КВ</div>
-              <h3>Верный Кирилл Витальевич</h3>
-              <p class="role">Хастл</p>
-              <p>Тренер из Южно-Сахалинска, 5 лет опыта, призёр конкурса «Дальневосточный хастл».</p>
+              <img class="teacher-photo" src="images/teachers/vernyy.png" width="640" height="800" alt="Верный Кирилл Витальевич" loading="lazy">
+              <div class="teacher-body">
+                <h3>Верный Кирилл Витальевич</h3>
+                <p class="role">Хастл</p>
+                <p>Тренер из Южно-Сахалинска, 5 лет опыта, призёр конкурса «Дальневосточный хастл».</p>
+              </div>
             </li>
           </ul>
         </div>
@@ -235,7 +258,7 @@
           </div>
           <aside class="contacts" id="contacts">
             <h2>Контакты</h2>
-            <p>Holla Dance School<br>Ленина 246А<br>Южно-Сахалинск</p>
+            <p>Holla Dance School<br>Ленина 246А<br>Южно-Сахалинск<br>напротив кафе «Маруся»</p>
             <p>Пн–сб, 10:00–22:00</p>
             <div class="messengers">
               <a href="tel:+79006652143">Телефон · +7 900 665-21-43</a>
@@ -250,8 +273,8 @@
 
     <footer class="site-footer">
       <a class="brand" href="#hero">
-        <img src="images/logo.svg" width="36" height="36" alt="">
-        <span>Holla Dance School</span>
+        <img src="images/logo.svg" width="48" height="45" alt="Holla Dance School">
+        <span>Holla</span>
       </a>
       <p>Южно-Сахалинск · хай-хилс, хип-хоп, хастл</p>
     </footer>
