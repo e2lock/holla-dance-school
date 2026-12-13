@@ -237,6 +237,7 @@ h3 {
   width: 100%;
   height: min(78vh, 640px);
   object-fit: cover;
+  object-position: center;
   border-radius: 28px;
   box-shadow: var(--shadow);
 }
