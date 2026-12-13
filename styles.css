@@ -121,6 +121,8 @@ button {
 
 .header-cta,
 .btn {
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
   padding: 0 18px;
   border: 0;
@@ -129,6 +131,11 @@ button {
   color: var(--accent-ink);
   font-weight: 800;
   text-decoration: none;
+}
+
+#trial-form .btn {
+  display: inline-flex;
+  width: 100%;
 }
 
 .header-cta {
